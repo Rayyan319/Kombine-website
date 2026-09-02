@@ -606,20 +606,22 @@ section{
     font-weight: 700;
     letter-spacing: -3px;
     color: #fff;
-    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-family: 'Oswald', Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
 }
 
 .about-header h2 span {
     color: var(--orange);
     font-style: italic;
+    font-weight: 700;
 }
 
 .about-subheading {
     margin: 20px 0 0;
     max-width: 600px;
-    font-size: 18px;
-    line-height: 1.6;
-    color: rgba(255, 255, 255, 0.85);
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.9);
     font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-weight: 400;
 }
@@ -650,18 +652,19 @@ section{
 
 .about-card h3 {
     margin: 0 0 20px;
-    font-size: 24px;
+    font-size: 22px;
     font-weight: 700;
     color: #fff;
     letter-spacing: -0.5px;
-    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-family: 'Oswald', Arial, Helvetica, sans-serif;
+    text-transform: uppercase;
 }
 
 .about-card p {
     margin: 0;
-    font-size: 16px;
+    font-size: 15px;
     line-height: 1.7;
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(255, 255, 255, 0.9);
     font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-weight: 400;
 }
@@ -813,7 +816,7 @@ section{
     }
 
     .about-card p {
-        font-size: 15px;
+        font-size: 14px;
         line-height: 1.6;
     }
 
