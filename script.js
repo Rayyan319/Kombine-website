@@ -6,17 +6,19 @@ const projects=[
 ];
 
 const track=document.getElementById("projectTrack");
-projects.forEach(p=>{
- const el=document.createElement("article");
- el.className="project";
- el.innerHTML=`
-  <div class="project__image">
-    <img src="${p.image}" alt="${p.name}" loading="lazy">
-    <button class="project__view" data-image="${p.image}" aria-label="View ${p.name}">VIEW</button>
-  </div>
-  <div class="project__meta"><div><h3 class="project__name">${p.name}</h3><p class="project__category">${p.category}</p></div></div>`;
- track.appendChild(el);
-});
+if (track) {
+  projects.forEach(p=>{
+   const el=document.createElement("article");
+   el.className="project";
+   el.innerHTML=`
+    <div class="project__image">
+      <img src="${p.image}" alt="${p.name}" loading="lazy">
+      <button class="project__view" data-image="${p.image}" aria-label="View ${p.name}">VIEW</button>
+    </div>
+    <div class="project__meta"><div><h3 class="project__name">${p.name}</h3><p class="project__category">${p.category}</p></div></div>`;
+   track.appendChild(el);
+  });
+}
 
 document.querySelectorAll(".project").forEach(project=>{
  project.addEventListener("click",()=>{
@@ -34,18 +36,49 @@ document.addEventListener('click', (e) => {
     window.open(img, '_blank');
   }
 });
-const navToggle=document.getElementById("navToggle");
-const mainNav=document.getElementById("mainNav");
-if(navToggle&&mainNav){
- navToggle.addEventListener("click",()=>{
-   const open=mainNav.classList.toggle("is-open");
-   navToggle.setAttribute("aria-expanded",String(open));
- });
- mainNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{
-   mainNav.classList.remove("is-open");
-   navToggle.setAttribute("aria-expanded","false");
- }));
+function setupNavigation() {
+  const navToggle = document.getElementById("navToggle");
+  const mainNav = document.getElementById("mainNav");
+
+  if (!navToggle || !mainNav) return;
+
+  navToggle.addEventListener("click", () => {
+    const open = mainNav.classList.toggle("is-open");
+    navToggle.setAttribute("aria-expanded", String(open));
+  });
+
+  mainNav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      mainNav.classList.remove("is-open");
+      navToggle.setAttribute("aria-expanded", "false");
+    });
+  });
 }
+
+function loadComponent(targetId, filePath) {
+  const target = document.getElementById(targetId);
+  if (!target) return Promise.resolve();
+
+  return fetch(filePath)
+    .then((response) => {
+      if (!response.ok) throw new Error(`${filePath} failed to load`);
+      return response.text();
+    })
+    .then((html) => {
+      target.innerHTML = html;
+    })
+    .catch((error) => {
+      console.error(error);
+      target.innerHTML = "";
+    });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  loadComponent("header", "components/header.html")
+    .then(() => setupNavigation())
+    .then(() => loadComponent("footer", "components/footer.html"));
+});
+
 const portfolioSection = document.querySelector(".portfolio-section");
 const metricNumbers = document.querySelectorAll(".metric-number");
 let portfolioAnimated = false;

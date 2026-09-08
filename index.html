@@ -8,27 +8,7 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
-
-<header class="site-nav">
-    <a class="site-nav__brand" href="#top" aria-label="Kombine home">
-        <img class="site-nav__logo" src="assets/logo.png" alt="Kombine">
-    </a>
-    <div class="site-nav__right">
-        </div>
-        <nav aria-label="Main navigation">
-            <ul class="site-nav__links" id="mainNav">
-                <li><a href="#top">Home</a></li>
-                <li><a href="#work">Work</a></li>
-                <li><a href="#industries-start">Industries</a></li>
-                <li><a href="#services-start">Services</a></li>
-                <li><a href="#portfolio">About</a></li>
-                <li><a href="#project-form">Contact</a></li>
-            </ul>
-        </nav>
-        <button class="site-nav__menu" id="navToggle" aria-label="Open navigation" aria-expanded="false"><span></span></button>
-    </div>
-</header>
-
+<div id="header"></div>
 <!-- BANNER / HERO -->
 <section class="hero" id="home">
     <div class="hero__grid">
@@ -60,7 +40,7 @@
 <section class="portfolio" id="work">
   <div class="portfolio__top">
     <div>
-      <h2 class="portfolio__heading">Selected<br><span>Projects.</span></h2>
+      <h2 class="portfolio__heading"><a href="case_studies.html">Selected<br><span>Projects.</span></a></h2>
     </div>
     <p class="portfolio__intro">A selection of brands we've helped shape, communicate and bring into the world. Different businesses. Different challenges. One approach: thoughtful creative work.</p>
   </div>
@@ -253,7 +233,10 @@
   <div class="industries-heading">
     <h2>INDUSTRIES<br>WE <em>SERVE</em></h2>
     <p>We partner with forward-thinking businesses across industries to create meaningful impact and measurable growth.</p>
-    <a href="#project-form" class="industries-arrow" aria-label="Start a project"><img src="assets/arrow.png" alt="" aria-hidden="true"></a>
+    <a class="industries_cta" href="#project_form">
+        <span>Start Your Project</span>
+        <img src="assets/arrow.png" alt="" class="industries_cta-arrow" aria-hidden="true">
+    </a>
   </div>
 </section>
 <section id="project-form">
@@ -308,51 +291,8 @@
 </div>
 </div>
 </section>
-<footer class="kombine-footer" id="contact">
-<div class="footer-main">
-<div class="footer-background"></div>
-<div class="footer-content">
-<div class="footer-brand">
-<img src="assets/logo.png" alt="Kombine Marketing" class="footer-logo">
-<div class="footer-accent-line"></div>
-<p>We combine creativity, strategy and digital innovation to help brands grow, engage and lead in the modern world.</p>
-</div>
-<div class="footer-navigation">
-<span class="footer-label">EXPLORE</span>
-<a href="#home">Home</a>
-<a href="#work">Our Work</a>
-<a href="#services-start">Services</a>
-<a href="#industries-start">Industries</a>
-<a href="#project-form">Contact</a>
-</div>
-<div class="footer-social">
-<span class="footer-label">FOLLOW US</span>
-<p>Ideas, creativity and the work behind the brands.</p>
-<div class="social-links" aria-label="Social media links">
-    <a href="#" aria-label="LinkedIn" target="_blank" rel="noopener">
-        <img src="assets/linkedin-app-white-icon.webp" alt="LinkedIn" />
-    </a>
-    <a href="#" aria-label="Instagram" target="_blank" rel="noopener">
-        <img src="assets/instagram-white-icon.webp" alt="Instagram" />
-    </a>
-    <a href="#" aria-label="YouTube" target="_blank" rel="noopener">
-        <img src="assets/youtube-icon.svg" alt="YouTube" />
-    </a>
-    <a href="#" aria-label="Behance" target="_blank" rel="noopener">
-        <img src="assets/behance-icon.svg" alt="Behance" />
-    </a>
-</div>
-</div>
-</div>
-</div>
-<div class="footer-bottom">
-<span>© <span id="footer-year"></span> Kombine Marketing. All rights reserved.</span>
-<div class="footer-legal">
-<a href="#">Privacy Policy</a>
-<a href="#">Terms & Conditions</a>
-</div>
-</div>
-</footer>
+
+<div id="footer"></div>
 
 <script src="script.js"></script>
 </body>
