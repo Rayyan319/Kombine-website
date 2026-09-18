@@ -286,12 +286,20 @@ section{
     font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
     cursor:pointer;box-shadow:0 10px 20px rgba(255,101,0,.18);transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
 }
-.portfolio__button-arrow,
-.portfolio-cta-arrow,
 .cta-primary-arrow,
 .cta-secondary-arrow,
-.form-submit-arrow{
-    display:inline-block;width:18px;height:18px;object-fit:contain;filter:brightness(0) invert(1);transition:transform .25s ease;
+.portfolio__button-arrow,
+.portfolio-cta-arrow,
+.form-submit-arrow,
+.hero__cta-arrow{
+    width:18px !important;
+    height:18px !important;
+    max-width:18px !important;
+    max-height:18px !important;
+    min-width:18px;
+    min-height:18px;
+    object-fit:contain;
+    display:inline-block;
 }
 .portfolio__button:hover,
 .portfolio-cta:hover,
