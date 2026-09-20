@@ -1,8 +1,8 @@
 const projects=[
-{name:"Second Cup F11",category:"Social Media Marketing",image:"assets/Second_Cup_F11.jpg"},
-{name:"IINIX",category:"Branding & Social Media",image:"assets/iinix.PNG"},
-{name:"Noori Gardens",category:"Social Media Marketing",image:"assets/Noori_Gardens.jpg"},
-{name:"Baynoon Associates",category:"Branding & Content",image:"assets/Baynoon.PNG"}
+{name:"Second Cup F11",slug:"second-cup-f11",category:"Social Media Marketing",image:"assets/Second_Cup_F11.jpg"},
+{name:"IINIX",slug:"iinix",category:"Branding & Social Media",image:"assets/iinix.PNG"},
+{name:"Noori Gardens",slug:"noori-gardens",category:"Social Media Marketing",image:"assets/Noori_Gardens.jpg"},
+{name:"Baynoon Associates",slug:"baynoon-associates",category:"Branding & Content",image:"assets/Baynoon.PNG"}
 ];
 
 const track=document.getElementById("projectTrack");
@@ -13,7 +13,7 @@ if (track) {
    el.innerHTML=`
     <div class="project__image">
       <img src="${p.image}" alt="${p.name}" loading="lazy">
-      <button class="project__view" data-image="${p.image}" aria-label="View ${p.name}">VIEW</button>
+      <button class="project__view" data-project="${p.slug}" aria-label="View ${p.name}">VIEW</button>
     </div>
     <div class="project__meta"><div><h3 class="project__name">${p.name}</h3><p class="project__category">${p.category}</p></div></div>`;
    track.appendChild(el);
@@ -31,9 +31,11 @@ document.querySelectorAll(".project").forEach(project=>{
 document.addEventListener('click', (e) => {
   const btn = e.target.closest('.project__view');
   if (!btn) return;
-  const img = btn.getAttribute('data-image');
-  if (img) {
-    window.open(img, '_blank');
+
+  const project = btn.getAttribute('data-project');
+
+  if (project) {
+    window.location.href = `case_studies.html?project=${project}`;
   }
 });
 function setupNavigation() {
@@ -170,4 +172,9 @@ if(year){
 year.textContent=new Date().getFullYear();
 }
 });
+const caseStudyProject = new URLSearchParams(window.location.search).get("project");
+
+if (caseStudyProject && typeof renderCaseStudy === "function") {
+  renderCaseStudy(caseStudyProject);
+}
 
