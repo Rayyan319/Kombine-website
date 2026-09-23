@@ -1,0 +1,525 @@
+/* =====================================================
+   ABOUT PAGE
+===================================================== */
+
+.about {
+    width: 100%;
+    background: var(--paper);
+    color: var(--ink);
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 31% 34% 35%;
+    min-height: 470px;
+    border-bottom: 1px solid rgba(23, 24, 23, 0.16);
+}
+
+
+/* LEFT */
+
+.about-hero-title {
+    padding: 54px 42px 45px 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid rgba(23, 24, 23, 0.12);
+}
+
+.about-topline {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--orange);
+}
+
+.about-hero-title h1 {
+    margin: 42px 0 30px;
+
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(54px, 5vw, 82px);
+    font-weight: 500;
+    line-height: .91;
+    letter-spacing: -1.8px;
+
+    text-transform: uppercase;
+}
+
+.about-title-bottom {
+    max-width: 270px;
+}
+
+.about-orange-line {
+    width: 38px;
+    height: 2px;
+    margin-bottom: 18px;
+    background: var(--orange);
+}
+
+.about-title-bottom p {
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+
+/* MIDDLE */
+
+.about-hero-copy {
+    padding: 58px 42px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    border-right: 1px solid rgba(23, 24, 23, 0.12);
+}
+
+.about-hero-copy p {
+    max-width: 330px;
+    margin: 0 0 22px;
+
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+.about-hero-copy p:last-child {
+    margin-bottom: 0;
+}
+
+.about-hero-copy .about-bold {
+    color: var(--ink);
+    font-weight: 600;
+}
+
+
+/* RIGHT IMAGE */
+
+.about-hero-image {
+    position: relative;
+    min-height: 470px;
+    overflow: hidden;
+    background: var(--panel);
+}
+
+.about-hero-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* =====================================================
+   SERVICES
+===================================================== */
+
+.about-services {
+    display: grid;
+    grid-template-columns: 25% 75%;
+
+    min-height: 350px;
+
+    border-bottom: 1px solid rgba(23, 24, 23, 0.16);
+}
+
+
+/* ARCHITECTURE */
+
+.services-image {
+    min-height: 350px;
+    overflow: hidden;
+
+    border-right: 1px solid rgba(23, 24, 23, 0.12);
+}
+
+.services-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+
+/* CONTENT */
+
+.services-content {
+    padding: 29px 4.5vw 35px;
+}
+
+.services-kicker {
+    margin-bottom: 17px;
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: var(--orange);
+}
+
+.services-content > h2 {
+    max-width: 690px;
+    margin: 0 0 25px;
+
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(25px, 2.2vw, 37px);
+    font-weight: 500;
+    line-height: .98;
+    letter-spacing: -.5px;
+}
+
+
+/* SERVICE GRID */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    column-gap: 50px;
+    row-gap: 26px;
+}
+
+.service {
+    min-width: 0;
+}
+
+.service-title {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    margin-bottom: 7px;
+}
+
+.service-title span {
+    width: 18px;
+    height: 2px;
+
+    flex: 0 0 auto;
+
+    background: var(--orange);
+}
+
+.service-title h3 {
+    margin: 0;
+
+    font-family: inherit;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+
+    white-space: nowrap;
+}
+
+.service p {
+    max-width: 205px;
+    margin: 0 0 0 31px;
+
+    font-size: 10px;
+    line-height: 1.55;
+    color: var(--muted);
+}
+
+
+/* =====================================================
+   APPROACH
+===================================================== */
+
+.about-approach {
+    display: grid;
+    grid-template-columns: 37% 32% 31%;
+
+    min-height: 365px;
+
+    background: var(--ink);
+    color: var(--paper);
+}
+
+
+/* LEFT */
+
+.approach-main {
+    padding: 55px 45px 50px 5vw;
+
+    border-right: 1px solid rgba(243, 240, 233, .2);
+}
+
+.approach-kicker {
+    margin-bottom: 23px;
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+
+    color: var(--orange);
+}
+
+.approach-main h2 {
+    margin: 0;
+
+    font-family: "Oswald", sans-serif;
+    font-size: clamp(35px, 3.5vw, 58px);
+    font-weight: 500;
+    line-height: .91;
+    letter-spacing: -1px;
+}
+
+.approach-line {
+    width: 38px;
+    height: 2px;
+
+    margin: 25px 0 17px;
+
+    background: var(--orange);
+}
+
+.approach-main > p {
+    max-width: 330px;
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.55;
+
+    color: rgba(243, 240, 233, .85);
+}
+
+
+/* MIDDLE */
+
+.approach-list {
+    padding: 38px 38px;
+
+    border-right: 1px solid rgba(243, 240, 233, .2);
+}
+
+.approach-item {
+    display: grid;
+    grid-template-columns: 43px 1fr;
+    gap: 15px;
+
+    padding: 10px 0 19px;
+}
+
+.approach-item + .approach-item {
+    margin-top: 3px;
+}
+
+.approach-icon {
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid var(--orange);
+
+    color: var(--orange);
+
+    font-size: 17px;
+}
+
+.approach-item h3 {
+    margin: 2px 0 5px;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+.approach-item p {
+    max-width: 230px;
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: rgba(243, 240, 233, .62);
+}
+
+
+/* RIGHT IMAGE */
+
+.approach-image {
+    position: relative;
+
+    min-height: 365px;
+
+    overflow: hidden;
+}
+
+.approach-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+}
+
+.approach-image-text {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 100%;
+
+    padding-left: 48%;
+
+    font-family: "Oswald", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+
+    line-height: 1.1;
+    letter-spacing: 2px;
+
+    color: white;
+}
+
+.approach-image-text span {
+    display: block;
+
+    width: 25px;
+    height: 2px;
+
+    margin-top: 25px;
+
+    background: var(--orange);
+}
+
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+
+    .about-hero {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .about-hero-copy {
+        display: none;
+    }
+
+    .about-hero-image {
+        min-height: 500px;
+    }
+
+    .about-services {
+        grid-template-columns: 30% 70%;
+    }
+
+    .services-grid {
+        column-gap: 25px;
+    }
+
+    .about-approach {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .approach-image {
+        display: none;
+    }
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .about-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero-title {
+        min-height: 560px;
+        padding: 42px 7vw;
+        border-right: none;
+    }
+
+    .about-hero-title h1 {
+        font-size: clamp(52px, 15vw, 78px);
+    }
+
+    .about-hero-copy {
+        display: flex;
+        padding: 45px 7vw;
+        border-right: none;
+        border-top: 1px solid rgba(23, 24, 23, .12);
+    }
+
+    .about-hero-image {
+        min-height: 400px;
+    }
+
+    .about-services {
+        grid-template-columns: 1fr;
+    }
+
+    .services-image {
+        min-height: 330px;
+        border-right: none;
+        border-bottom: 1px solid rgba(23, 24, 23, .12);
+    }
+
+    .services-content {
+        padding: 45px 7vw;
+    }
+
+    .services-content > h2 {
+        font-size: 30px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+    .service-title h3 {
+        white-space: normal;
+    }
+
+    .about-approach {
+        grid-template-columns: 1fr;
+    }
+
+    .approach-main {
+        padding: 60px 7vw;
+        border-right: none;
+    }
+
+    .approach-main h2 {
+        font-size: 43px;
+    }
+
+    .approach-list {
+        padding: 40px 7vw;
+        border-right: none;
+        border-top: 1px solid rgba(243, 240, 233, .2);
+    }
+
+    .approach-image {
+        display: block;
+        min-height: 400px;
+    }
+
+    .approach-image-text {
+        padding-left: 45%;
+    }
+}

@@ -4,8 +4,14 @@
 
 .archive {
     width: 100%;
-    background: var(--paper);
+    background: #fff;
     color: var(--ink);
+    font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
+}
+
+body:has(.archive),
+body:has(.archive) .site-nav {
+    background: #fff;
 }
 
 
@@ -14,12 +20,41 @@
    ========================================= */
 
 .archive-hero {
+    position: relative;
     min-height: 68vh;
     padding: 70px 7vw 90px;
 
     display: flex;
     flex-direction: column;
     justify-content: space-between;
+
+    background: #e8e8e8;
+    color: var(--ink);
+    overflow: hidden;
+}
+
+.archive-hero::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: clamp(45px, 8vw, 120px);
+    background: #fff;
+    clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    pointer-events: none;
+}
+
+.archive-hero::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: clamp(55px, 9vw, 135px);
+    background: #ff6500;
+    clip-path: polygon(0 100%, 100% 0, 100% 100%);
+    pointer-events: none;
 }
 
 .archive-hero-top {
@@ -28,12 +63,12 @@
     align-items: center;
 
     padding-bottom: 40px;
-    border-bottom: 1px solid rgba(23, 24, 23, 0.15);
+    border-bottom: 1px solid var(--line);
 }
 
 .archive-label,
 .archive-count {
-    font-family: inherit;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-size: 11px;
     line-height: 1;
     letter-spacing: 1.5px;
@@ -41,7 +76,7 @@
 }
 
 .archive-label {
-    color: var(--orange);
+    color: var(--ink);
 }
 
 .archive-count {
@@ -50,9 +85,9 @@
 
 .archive-hero-main {
     display: grid;
-    grid-template-columns: 1.15fr .85fr;
-    gap: 80px;
-    align-items: end;
+    grid-template-columns: 1fr;
+    gap: 35px;
+    align-items: start;
 
     padding-top: 80px;
 }
@@ -60,33 +95,37 @@
 .archive-hero h1 {
     margin: 0;
 
-    font-family: "Oswald", sans-serif;
-    font-weight: 500;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: var(--ink);
 
-    font-size: clamp(80px, 13vw, 190px);
+    font-size: clamp(64px, 10vw, 150px);
     line-height: .82;
-    letter-spacing: -3px;
+    letter-spacing: -.055em;
 
     text-transform: uppercase;
 }
 
+.archive-highlight {
+    color: #ff6500;
+}
+
 .archive-intro {
-    max-width: 410px;
-    padding-bottom: 8px;
+    max-width: 520px;
 }
 
 .archive-intro p {
-    margin: 0 0 35px;
+    margin: 0;
 
     font-family: inherit;
-    font-size: 16px;
-    line-height: 1.65;
+    font-size: 15px;
+    line-height: 1.6;
 
-    color: var(--muted);
+    color: rgba(23, 24, 23, .72);
 }
 
 .archive-scroll {
-    font-family: inherit;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-size: 10px;
     letter-spacing: 1.5px;
     text-transform: uppercase;
@@ -105,9 +144,9 @@
 
 .archive-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 
-    column-gap: 45px;
+    column-gap: 32px;
     row-gap: 95px;
 }
 
@@ -140,7 +179,7 @@
 
     background: var(--panel);
 
-    border: 1px solid rgba(23, 24, 23, .16);
+    border: 1px solid var(--line);
 
     margin-bottom: 20px;
 }
@@ -174,7 +213,7 @@
 }
 
 .archive-project-category {
-    font-family: inherit;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
 
     font-size: 10px;
     line-height: 1;
@@ -185,14 +224,6 @@
     color: var(--orange);
 }
 
-.archive-project-number {
-    font-family: "Oswald", sans-serif;
-
-    font-size: 13px;
-
-    color: var(--muted);
-}
-
 
 /* =========================================
    CARD TITLE
@@ -201,12 +232,12 @@
 .archive-project h2 {
     margin: 0 0 12px;
 
-    font-family: "Oswald", sans-serif;
-    font-weight: 500;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-weight: 700;
 
     font-size: clamp(38px, 4vw, 58px);
     line-height: .92;
-    letter-spacing: -.5px;
+    letter-spacing: -.055em;
 
     text-transform: uppercase;
 }
@@ -238,22 +269,23 @@
     align-items: center;
     gap: 10px;
 
-    font-family: inherit;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
 
     font-size: 10px;
     letter-spacing: 1.4px;
     text-transform: uppercase;
 
-    color: var(--ink);
+    color: var(--orange);
 }
 
-.archive-project-link span {
-    font-size: 16px;
-
+.archive-project-link img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
     transition: transform .2s ease;
 }
 
-.archive-project:hover .archive-project-link span {
+.archive-project:hover .archive-project-link img {
     transform: translateX(4px);
 }
 
@@ -263,7 +295,7 @@
    ========================================= */
 
 .archive-project-image::after {
-    content: "→";
+    content: none;
 
     position: absolute;
 
@@ -271,20 +303,6 @@
     bottom: 16px;
 
     width: 42px;
-    height: 42px;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    border-radius: 50%;
-
-    background: var(--orange);
-    color: #fff;
-
-    font-size: 17px;
-
-    opacity: 0;
     transform: translateY(6px);
 
     transition:
@@ -297,55 +315,6 @@
     transform: translateY(0);
 }
 
-
-/* =========================================
-   STATEMENT
-   ========================================= */
-
-.archive-statement {
-    padding: 120px 7vw;
-
-    display: grid;
-    grid-template-columns: 80px 1fr 360px;
-
-    gap: 50px;
-    align-items: start;
-
-    background: var(--ink);
-    color: var(--paper);
-}
-
-.statement-number {
-    font-family: "Oswald", sans-serif;
-    font-size: 16px;
-
-    color: var(--orange);
-}
-
-.archive-statement h2 {
-    margin: 0;
-
-    font-family: "Oswald", sans-serif;
-    font-weight: 500;
-
-    font-size: clamp(52px, 6vw, 90px);
-    line-height: .88;
-    letter-spacing: -.5px;
-
-    text-transform: uppercase;
-}
-
-.archive-statement p {
-    max-width: 340px;
-
-    margin: 8px 0 0;
-
-    font-family: inherit;
-    font-size: 14px;
-    line-height: 1.7;
-
-    color: rgba(243, 240, 233, .65);
-}
 
 
 /* =========================================
@@ -364,6 +333,7 @@
     }
 
     .archive-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         column-gap: 25px;
     }
 
@@ -402,7 +372,7 @@
     }
 
     .archive-hero h1 {
-        font-size: clamp(70px, 21vw, 120px);
+        font-size: clamp(58px, 17vw, 100px);
         letter-spacing: -2px;
     }
 

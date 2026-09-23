@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700;800&display=swap');
+
 :root{
   --paper:#f3f0e9;
   --ink:#171817;
@@ -12,8 +14,6 @@
 /* =========================================================
   KOMBINE — ARCHITECTURAL CREATIVE STUDIO
   ========================================================= */
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700;800&display=swap');
-
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 html{scroll-behavior:smooth}
