@@ -47,7 +47,7 @@
 .about-hero-title h1 {
     margin: 42px 0 30px;
 
-    font-family: "Oswald", sans-serif;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-size: clamp(54px, 5vw, 82px);
     font-weight: 500;
     line-height: .91;
@@ -189,7 +189,7 @@
     max-width: 690px;
     margin: 0 0 25px;
 
-    font-family: "Oswald", sans-serif;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-size: clamp(25px, 2.2vw, 37px);
     font-weight: 500;
     line-height: .98;
@@ -285,7 +285,7 @@
 .approach-main h2 {
     margin: 0;
 
-    font-family: "Oswald", sans-serif;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-size: clamp(35px, 3.5vw, 58px);
     font-weight: 500;
     line-height: .91;
@@ -395,7 +395,7 @@
 
     padding-left: 48%;
 
-    font-family: "Oswald", sans-serif;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
     font-size: 17px;
     font-weight: 500;
 
