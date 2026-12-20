@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700;800&display=swap');
+
 :root{
   --paper:#f3f0e9;
   --ink:#171817;
@@ -8,12 +10,11 @@
   --nav-height:92px;
   --panel:#e9e5dc;
   --about-overlay-opacity: 0.60;
+  --white: #ffffff;
 }
 /* =========================================================
   KOMBINE — ARCHITECTURAL CREATIVE STUDIO
   ========================================================= */
-@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;700;800&display=swap');
-
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
 html{scroll-behavior:smooth}
@@ -55,7 +56,7 @@ h1,h2,h3,.hero__title,.portfolio__heading,.project__name{
 /* ========================= NAV ========================= */
 .site-nav{
   position:fixed;z-index:999;height:var(--nav-height);display:flex;align-items:center;top:0;left:0;right:0;
-  justify-content:space-between;padding:0 5vw;background:var(--paper);
+  justify-content:space-between;padding:0 5vw;background:var(--white);
   border-bottom:1px solid var(--line)
 }
 .site-nav__brand{display:inline-flex;align-items:center;text-decoration:none}
@@ -286,12 +287,20 @@ section{
     font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
     cursor:pointer;box-shadow:0 10px 20px rgba(255,101,0,.18);transition:transform .25s ease,box-shadow .25s ease,background .25s ease,color .25s ease;
 }
-.portfolio__button-arrow,
-.portfolio-cta-arrow,
 .cta-primary-arrow,
 .cta-secondary-arrow,
-.form-submit-arrow{
-    display:inline-block;width:18px;height:18px;object-fit:contain;filter:brightness(0) invert(1);transition:transform .25s ease;
+.portfolio__button-arrow,
+.portfolio-cta-arrow,
+.form-submit-arrow,
+.hero__cta-arrow{
+    width:18px !important;
+    height:18px !important;
+    max-width:18px !important;
+    max-height:18px !important;
+    min-width:18px;
+    min-height:18px;
+    object-fit:contain;
+    display:inline-block;
 }
 .portfolio__button:hover,
 .portfolio-cta:hover,
