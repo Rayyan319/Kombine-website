@@ -1,0 +1,417 @@
+/* =====================================================
+   CONTACT PAGE
+===================================================== */
+.contact-page {
+    position: relative;
+    width: 100%;
+    min-height: calc(100vh - var(--nav-height));
+    background: var(--white);
+    color: var(--ink);
+    font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    overflow: hidden;
+}
+/* =====================================================
+   MAIN CONTACT AREA
+===================================================== */
+.contact-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    min-height: calc(100vh - var(--nav-height));
+    padding: 78px 6.5vw 55px;
+    gap: 55px;
+    position: relative;
+}
+/* =====================================================
+   LEFT INTRO
+===================================================== */
+.contact-intro {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-top: 10px;
+}
+.contact-label {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--orange);
+}
+/* HEADING */
+.contact-intro h1 {
+  max-width:570px;
+  font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-size:clamp(42px,5.5vw,78px);
+  line-height:.91;
+  letter-spacing:-.055em;
+  text-transform:uppercase;
+  font-weight:700;
+}
+.contact-intro h1 span{
+    color: var(--orange);
+}
+/* DESCRIPTION */
+.contact-description {
+    padding: 20px 0 0 0;
+    max-width: 480px;
+}
+.contact-description p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #4f504d;
+}
+/* =====================================================
+   LEFT CTA
+===================================================== */
+.contact-cta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 237px;
+    height: 58px;
+    margin-top: 38px;
+    padding: 0 20px 0 25px;
+    border-radius: 12px;
+    background: var(--orange);
+    color: #ffffff;
+    text-decoration: none;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    transition:
+        background .25s ease,
+        transform .25s ease;
+}
+.contact-cta:hover {
+    background: var(--orange-hover);
+    transform: translateY(-2px);
+}
+.contact-cta-arrow {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+    transition: transform .2s ease;
+}
+.contact-cta:hover .contact-cta-arrow {
+    transform: translateX(5px);
+}
+/* =====================================================
+   CONTACT DETAILS
+===================================================== */
+.contact-details {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 38px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(23, 24, 23, .14);
+    gap: 30px;
+}
+.contact-detail {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    padding-right: 30px;
+    border-right: 1px solid rgba(23, 24, 23, .14);
+    gap: 13px;
+}
+.contact-detail-icon {
+    color: var(--orange);
+    font-size: 17px;
+}
+.contact-detail div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.contact-detail-label {
+    font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    letter-spacing: .8px;
+}
+.contact-detail a,
+.contact-detail div > span:last-child {
+    font-family: 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    color: var(--ink);
+    text-decoration: none;
+}
+.contact-detail a:hover {
+    color: var(--orange);
+}
+/* SOCIALS */
+.contact-socials {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+.contact-socials a {
+    color: var(--ink);
+    text-decoration: none;
+    line-height: 0;
+}
+.contact-socials img {
+    display: block;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    filter: brightness(0);
+    transition: filter .2s ease;
+}
+.contact-socials a:hover img,
+.contact-socials a:focus-visible img {
+    filter: brightness(0) saturate(100%) invert(42%) sepia(100%) saturate(3794%) hue-rotate(1deg) brightness(103%) contrast(105%);
+}
+/* =====================================================
+   FORM PANEL
+===================================================== */
+.contact-form-wrap {
+    align-self: start;
+    width: 100%;
+    max-width: 680px;
+    margin-top: 0;
+    border: 1px solid rgba(23, 24, 23, .2);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--panel);
+}
+.contact-form {
+    padding: 55px 40px 45px;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+}
+/* FORM ROW */
+.contact-form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+}
+/* FIELD */
+.form-field {
+    min-width: 0;
+}
+.form-field label {
+    display: block;
+    margin-bottom: 17px;
+    font-family: inherit;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 1.7px;
+    color: var(--ink);
+}
+.form-field label span {
+    color: var(--orange);
+}
+/* INPUTS */
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid rgba(23, 24, 23, .25);
+    border-radius: 8px;
+    background: #fff;
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    outline: none;
+    transition:
+        border-color .2s ease,
+        background .2s ease;
+}
+.form-field input,
+.form-field select {
+    height: 48px;
+    padding: 0 12px;
+}
+.form-field textarea {
+    min-height: 135px;
+    padding: 12px;
+    resize: vertical;
+    line-height: 1.6;
+}
+/* PLACEHOLDERS */
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: #8d8e91;
+    opacity: 1;
+}
+.form-field select {
+    appearance: none;
+    cursor: pointer;
+    padding-right: 30px;
+    background-image:
+        linear-gradient(45deg, transparent 50%, #171817 50%),
+        linear-gradient(135deg, #171817 50%, transparent 50%);
+    background-position:
+        calc(100% - 8px) 21px,
+        calc(100% - 3px) 21px;
+    background-size:
+        5px 5px,
+        5px 5px;
+    background-repeat: no-repeat;
+}
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    border-color: var(--orange);
+}
+/* MESSAGE */
+.form-message {
+    margin-bottom: 38px;
+}
+/* =====================================================
+   FORM BUTTON
+===================================================== */
+.form-submit {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 214px;
+    height: 53px;
+    padding: 0 20px 0 24px;
+    border: none;
+    background: var(--orange);
+    color: #ffffff;
+    cursor: pointer;
+    font-family: 'Oswald', 'Proxima Nova', Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    transition:
+        background .25s ease,
+        transform .25s ease;
+}
+.form-submit:hover {
+    background: var(--orange-hover);
+    transform: translateY(-2px);
+}
+.contact-page .form-submit:hover span {
+    background: transparent;
+    color: inherit;
+    border-color: transparent;
+}
+.form-submit-arrow {
+    filter: brightness(0) invert(1);
+    transition: transform .2s ease;
+}
+.form-submit:hover .form-submit-arrow {
+    transform: translateX(5px);
+}
+/* =====================================================
+   BOTTOM
+===================================================== */
+.contact-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6.5vw;
+    border-top: 1px solid rgba(23, 24, 23, .12);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.contact-bottom span {
+    color: var(--orange);
+}
+.contact-bottom p {
+    margin: 0;
+    color: var(--muted);
+    letter-spacing: .5px;
+    text-transform: none;
+}
+/* =====================================================
+   TABLET
+===================================================== */
+@media (max-width: 1000px) {
+    .contact-main {
+        grid-template-columns: 1fr;
+        padding-top: 60px;
+    }
+    .contact-intro {
+        padding-bottom: 20px;
+    }
+    .contact-details {
+        margin-top: 55px;
+    }
+    .contact-form-wrap {
+        margin-top: 0;
+    }
+}
+/* =====================================================
+   MOBILE
+===================================================== */
+@media (max-width: 650px) {
+    .contact-main {
+        display: block;
+        padding:
+            45px
+            6vw
+            50px;
+    }
+    .contact-intro h1 {
+        font-size: clamp(48px, 15vw, 72px);
+        letter-spacing: -.055em;
+    }
+    .contact-cta {
+        width: 220px;
+    }
+    .contact-details {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 18px;
+        margin-top: 55px;
+    }
+    .contact-detail {
+        border-right: none;
+        padding-right: 0;
+    }
+    .contact-socials {
+        padding-top: 8px;
+    }
+    .contact-form-wrap {
+        margin-top: 45px;
+    }
+    .contact-form {
+        padding: 35px 24px;
+    }
+    .contact-form-row {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        margin-bottom: 32px;
+    }
+    .form-message {
+        margin-bottom: 30px;
+    }
+    .form-submit {
+        width: 100%;
+    }
+    .contact-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 22px 6vw;
+    }
+}

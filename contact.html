@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us</title>
+    <meta name="description"
+        content="Start a project with Kombine Marketing. Tell us about your business, goals, and what you want to build.">
+    <link rel="icon" type="image/png" href="assets/kombine_favicon_32.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+<div id="header"></div>
+<main class="contact-page">
+    <section class="contact-main">
+        <!-- =================================
+             LEFT CONTENT
+        ================================== -->
+        <div class="contact-intro">
+            <h1>LET'S BUILD<br><span>SOMETHING</span><br>MEANINGFUL.</h1>
+            <div class="contact-orange-line"></div>
+            <div class="contact-description">
+                <p>Have a project in mind, a business that needs direction, or simply an idea you'd like to explore?</p>
+            </div>
+            <a href="#project-form" class="contact-cta">
+                <span>Tell us about it.</span>
+                <img src="assets/arrow.png" alt="" class="contact-cta-arrow" aria-hidden="true">
+            </a>
+            <!-- CONTACT DETAILS -->
+            <div class="contact-details">
+                <div class="contact-detail">
+                    <span class="contact-detail-icon">
+                        ✉
+                    </span>
+                    <div>
+                        <span class="contact-detail-label">
+                            Prefer email?
+                        </span>
+                        <a href="mailto:hello@kombine.pk">
+                            hello@kombine.pk
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-detail">
+                    <span class="contact-detail-icon">
+                        ♧
+                    </span>
+                    <div>
+                        <span class="contact-detail-label">
+                            Based in
+                        </span>
+                        <span>
+                            Islamabad, Pakistan
+                        </span>
+                    </div>
+                </div>
+                <div class="contact-socials">
+                    <a href="#" aria-label="LinkedIn">
+                        <img src="assets/linkedin-app-white-icon.webp" alt="">
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <img src="assets/instagram-white-icon.webp" alt="">
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <img src="assets/youtube-icon.svg" alt="">
+                    </a>
+                    <a href="#" aria-label="Behance">
+                        <img src="assets/behance-icon.svg" alt="">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- =================================
+             FORM
+        ================================== -->
+        <div class="contact-form-wrap" id="project-form">
+            <form class="contact-form" action="#" method="post">
+                <div class="contact-form-row">
+                    <div class="form-field">
+                        <label for="name">
+                            YOUR NAME <span>*</span>
+                        </label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Full name"
+                            required
+                        >
+                    </div>
+                    <div class="form-field">
+                        <label for="email">
+                            YOUR EMAIL <span>*</span>
+                        </label>
+                        <input type="email"id="email"name="email"placeholder="you@company.com"required>
+                    </div>
+                </div>
+                <div class="contact-form-row">
+                    <div class="form-field">
+                        <label for="company">
+                            COMPANY <span>*</span>
+                        </label>
+                        <input
+                            type="text"
+                            id="company"
+                            name="company"
+                            placeholder="Company name"
+                            required
+                        >
+                    </div>
+                    <div class="form-field">
+                        <label for="service">
+                            WHAT DO YOU NEED? <span>*</span>
+                        </label>
+                        <select id="service" name="service" required>
+                            <option value="" selected disabled>
+                                Select a service
+                            </option>
+                            <option value="marketing-growth">Marketing &amp; Growth</option>
+                            <option value="ai-automation">AI &amp; Automation</option>
+                            <option value="brand-web">Brand &amp; Web Design</option>
+                            <option value="content-social">Content &amp; Social Media</option>
+                            <option value="lead-generation">Lead Generation</option>
+                            <option value="product-marketing">Product Marketing</option>
+                            <option value="other">Something else</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-field form-message">
+                    <label for="message">TELL US ABOUT YOUR PROJECT <span>*</span></label>
+                    <textarea id="message" name="message" placeholder="Tell us a bit about your project, goals, and any specific details..." required></textarea>
+                </div>
+                <button type="submit" class="form-submit">
+                    <span>SEND INQUIRY</span>
+                    <img src="assets/arrow.png" alt="" class="form-submit-arrow" aria-hidden="true">
+                </button>
+            </form>
+        </div>
+    </section>
+</main>
+<div id="footer"></div>
+<script src="script.js"></script>
+</body>
+</html>
